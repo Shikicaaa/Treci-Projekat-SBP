@@ -1,0 +1,6 @@
+@KlinikaWebAPI_HostAddress = http://localhost:5276
+
+GET {{KlinikaWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
